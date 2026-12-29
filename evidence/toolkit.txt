@@ -41,3 +41,14 @@ up to date in 569ms
 > node build.mjs
 
 Built 8 local assets in dist. No network dependencies.
+
+Deployment verification, 2026-12-29 (UTC+8)
+Source revision 0db61bc8d2f44edf8248534d37de7febb038d792
+AWS Amplify Gen 3, ap-southeast-2, frontend only
+Preview: aws amplifygen3 deploy --env preview
+DeploymentID 7lk15tsrcz, succeeded. Checked the fixed mix and break-even controls.
+Production: aws amplifygen3 deploy --env production
+DeploymentID b6wxog5rto, succeeded. Visit https://mixframe.amplify.app/
+Anonymous HTTP requests returned 200 for the index, stylesheet, icon and five ES modules.
+All eight responses matched the build after normalizing line endings.
+April mix: 61%. Break-even: 66% at 36.67% Express. May mix: 79%.

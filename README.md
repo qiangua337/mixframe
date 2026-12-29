@@ -4,7 +4,7 @@
 
 Built for the [AWS Amplify Your Ideas Competition](https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas). Category **Workplace Efficiency** · #workplace-efficiency · [MIT](LICENSE)
 
-[Watch the two-minute demo](https://youtu.be/a1hzUwMUVbM) · [AWS Agent Toolkit evidence](evidence/toolkit.txt) · [Worked example](examples/transit.csv)
+[Open Mixframe on AWS Amplify](https://mixframe.amplify.app/) · [Watch the two-minute demo](https://youtu.be/a1hzUwMUVbM) · [AWS Agent Toolkit evidence](evidence/toolkit.txt) · [Worked example](examples/transit.csv)
 
 ![A ribbon shows how express trips grew to 80 percent of service while the combined on-time rate reached 79 percent](evidence/workbench.jpg)
 
