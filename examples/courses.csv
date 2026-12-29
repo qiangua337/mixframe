@@ -1,0 +1,4 @@
+group,before_success,before_total,after_success,after_total
+Workshops,240,300,85,100
+Labs,105,150,108,150
+Seminars,20,50,115,250

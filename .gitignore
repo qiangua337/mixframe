@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.amplify/
+.aws/
+.env*
+.secrets/
+*.log
+*.local
+*.pem
+.DS_Store
+

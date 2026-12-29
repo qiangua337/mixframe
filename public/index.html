@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Mixframe checks whether a headline rate moves against every group behind it. Reweight, verify and share a standalone brief.">
+<title>Mixframe — Check the story behind a rate</title>
+<link rel="icon" href="./mark.svg">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header><div class="wrap nav">
+<div class="brand"><img width="36" height="36" src="./mark.svg" alt="">Mixframe</div>
+<button class="ghost about" data-action="guide">How it works</button>
+<span class="filler"></span>
+<button class="outline" data-action="import"><svg viewBox="0 0 24 24"><path d="M4 16v4h16v-4M12 16V4m-5 5 5-5 5 5"/></svg>Import CSV</button>
+<button class="primary" data-action="export"><svg viewBox="0 0 24 24"><path d="M4 16v4h16v-4M12 4v12m-5-5 5 5 5-5"/></svg>Export brief</button>
+</div></header>
+<main class="wrap" id="app"><p>Opening the local examples…</p></main>
+<noscript>Allow JavaScript to run the calculations locally. The page never uploads your data.</noscript>
+<footer class="wrap"><span>Mixframe &nbsp; / &nbsp; Calculated in your browser</span><button data-action="method" class="ghost">Math &amp; limitations</button></footer>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog><div role="status" id="status"></div>
+</body></html>

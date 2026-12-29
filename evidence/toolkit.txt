@@ -1,0 +1,43 @@
+Mixframe / AWS Amplify build record
+Recorded 2026-12-29T14:15:48.2283732+08:00
+
+> aws --version
+aws-cli/2.44.9 Python/3.14.11 Windows/11 exe/AMD64
+> aws agent-toolkit list-installed-skills --agent codex --query "skills[].{name:name,agent:agent}" --output json
+[
+    {
+        "name": "aws-amplify",
+        "agent": "Codex"
+    }
+]
+
+
+> Installed skill metadata (local source path omitted)
+name: aws-amplify
+version: 3
+SKILL.md SHA-256 14FF3D0279A0B3CD783EF6F13881CD97FBFE05A9FF7FE2BF0679A6974CFFF551
+
+> aws amplifygen3 local init --type frontend-only
+{
+  "ok": true,
+  "data": {
+    "app": "mixframe",
+    "type": "frontend-only",
+    "config": "amplify.jsonc (updated)"
+  },
+  "next_steps": [
+    "aws amplifygen3 deploy"
+  ]
+}
+
+> node --version
+v24.22.0
+> npm ci
+
+up to date in 569ms
+> npm run build
+
+> mixframe@1.0.0 build
+> node build.mjs
+
+Built 8 local assets in dist. No network dependencies.

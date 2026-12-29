@@ -1,0 +1,13 @@
+{
+  "name": "mixframe",
+  "version": "1.0.0",
+  "description": "Interrogate a rate change without uploading a dataset",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node build.mjs",
+    "start": "node serve.mjs"
+  }
+}
